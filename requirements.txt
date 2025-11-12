@@ -1,0 +1,16 @@
+langchain>=0.1.0
+langgraph>=0.0.10
+chromadb>=0.4.15
+sqlalchemy>=2.0.0
+pyodbc>=4.0.39
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+typing-extensions>=4.5.0
+aiosqlite>=0.19.0
+asyncio>=3.4.3
+pydantic>=2.0.0
+dataclasses-json>=0.5.7
+loguru>=0.7.0
+langchain-community>=0.0.10
+gradio>=4.13.0
